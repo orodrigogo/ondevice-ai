@@ -1,4 +1,4 @@
-package com.ondeviceai
+package com.rodrigogsantana.ondeviceai
 
 import android.os.Build
 import android.os.Bundle

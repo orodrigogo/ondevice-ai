@@ -2,6 +2,36 @@
   "expo": {
     "name": "ondevice-ai",
     "slug": "ondevice-ai",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "ios": {
+      "appleTeamId": "8KHF8KJUPU",
+      "bundleIdentifier": "com.rodrigogsantana.ondeviceai"
+    },
+    "plugins": [
+      [
+        "react-native-audio-api",
+        {
+          "iosBackgroundMode": true,
+          "iosMicrophonePermission": "This app requires access to the microphone to record audio.",
+          "androidPermissions": [
+            "android.permission.MODIFY_AUDIO_SETTINGS",
+            "android.permission.FOREGROUND_SERVICE",
+            "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+          ],
+          "androidForegroundService": true,
+          "androidFSTypes": [
+            "mediaPlayback"
+          ]
+        }
+      ]
+    ],
+    "android": {
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ],
+      "package": "com.rodrigogsantana.ondeviceai"
+    }
   }
 }

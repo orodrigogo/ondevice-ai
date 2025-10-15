@@ -7,29 +7,29 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0154BD736F240DFC80F4C9B1 /* ExpoModulesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F413F749D731B10725BE2C /* ExpoModulesProvider.swift */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
-		19E7EA2FC4A4FA3D07E06E1B /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = FFF32396A38181F9359A881A /* PrivacyInfo.xcprivacy */; };
-		24DE5B8D1879A6F359EAD4F7 /* ExpoModulesProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F05BD7683959636B1923B63 /* ExpoModulesProvider.swift */; };
+		2B45B9A9279CBEC8637B3E57 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 870F7CC2EA185D77AACF21A5 /* PrivacyInfo.xcprivacy */; };
 		3E461D99554A48A4959DE609 /* SplashScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */; };
-		A173D9FC6C5F9A57983808A2 /* libPods-ondeviceai.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 079B9F4544FB28F2C82A418C /* libPods-ondeviceai.a */; };
 		BB2F792D24A3F905000567C9 /* Expo.plist in Resources */ = {isa = PBXBuildFile; fileRef = BB2F792C24A3F905000567C9 /* Expo.plist */; };
+		BCC8F78A43541DC9AC22CD2D /* libPods-ondeviceai.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 14EC58EF1776F85B98DF231F /* libPods-ondeviceai.a */; };
 		F11748422D0307B40044C1D9 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F11748412D0307B40044C1D9 /* AppDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		079B9F4544FB28F2C82A418C /* libPods-ondeviceai.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ondeviceai.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07F961A680F5B00A75B9A /* ondeviceai.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ondeviceai.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = ondeviceai/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ondeviceai/Info.plist; sourceTree = "<group>"; };
-		5F05BD7683959636B1923B63 /* ExpoModulesProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExpoModulesProvider.swift; path = "Pods/Target Support Files/Pods-ondeviceai/ExpoModulesProvider.swift"; sourceTree = "<group>"; };
+		14EC58EF1776F85B98DF231F /* libPods-ondeviceai.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ondeviceai.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		18F413F749D731B10725BE2C /* ExpoModulesProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExpoModulesProvider.swift; path = "Pods/Target Support Files/Pods-ondeviceai/ExpoModulesProvider.swift"; sourceTree = "<group>"; };
+		3810AA3B3D8EA5DDBB88D7D8 /* Pods-ondeviceai.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ondeviceai.debug.xcconfig"; path = "Target Support Files/Pods-ondeviceai/Pods-ondeviceai.debug.xcconfig"; sourceTree = "<group>"; };
+		4F1FE41A8CA13AFD83C9DC87 /* Pods-ondeviceai.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ondeviceai.release.xcconfig"; path = "Target Support Files/Pods-ondeviceai/Pods-ondeviceai.release.xcconfig"; sourceTree = "<group>"; };
+		870F7CC2EA185D77AACF21A5 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = ondeviceai/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = SplashScreen.storyboard; path = ondeviceai/SplashScreen.storyboard; sourceTree = "<group>"; };
-		AA3D32249605E3C8B0D5553D /* Pods-ondeviceai.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ondeviceai.release.xcconfig"; path = "Target Support Files/Pods-ondeviceai/Pods-ondeviceai.release.xcconfig"; sourceTree = "<group>"; };
 		BB2F792C24A3F905000567C9 /* Expo.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Expo.plist; sourceTree = "<group>"; };
-		E553E9FAAC25C20617077571 /* Pods-ondeviceai.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ondeviceai.debug.xcconfig"; path = "Target Support Files/Pods-ondeviceai/Pods-ondeviceai.debug.xcconfig"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 		F11748412D0307B40044C1D9 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = ondeviceai/AppDelegate.swift; sourceTree = "<group>"; };
 		F11748442D0722820044C1D9 /* ondeviceai-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "ondeviceai-Bridging-Header.h"; path = "ondeviceai/ondeviceai-Bridging-Header.h"; sourceTree = "<group>"; };
-		FFF32396A38181F9359A881A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = ondeviceai/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -37,7 +37,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A173D9FC6C5F9A57983808A2 /* libPods-ondeviceai.a in Frameworks */,
+				BCC8F78A43541DC9AC22CD2D /* libPods-ondeviceai.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -53,7 +53,15 @@
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				AA286B85B6C04FC6940260E9 /* SplashScreen.storyboard */,
-				FFF32396A38181F9359A881A /* PrivacyInfo.xcprivacy */,
+				870F7CC2EA185D77AACF21A5 /* PrivacyInfo.xcprivacy */,
+			);
+			name = ondeviceai;
+			sourceTree = "<group>";
+		};
+		16655ED6D818670ECA789E79 /* ondeviceai */ = {
+			isa = PBXGroup;
+			children = (
+				18F413F749D731B10725BE2C /* ExpoModulesProvider.swift */,
 			);
 			name = ondeviceai;
 			sourceTree = "<group>";
@@ -62,27 +70,17 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				079B9F4544FB28F2C82A418C /* libPods-ondeviceai.a */,
+				14EC58EF1776F85B98DF231F /* libPods-ondeviceai.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		7B8F5F31982F2D75611794B7 /* ExpoModulesProviders */ = {
+		7119F1DD3D54B53E38AC9D23 /* ExpoModulesProviders */ = {
 			isa = PBXGroup;
 			children = (
-				FA541F9047DB3B9FDDB7FBE3 /* ondeviceai */,
+				16655ED6D818670ECA789E79 /* ondeviceai */,
 			);
 			name = ExpoModulesProviders;
-			sourceTree = "<group>";
-		};
-		7FCE5EC98611C13FB9D9D831 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				E553E9FAAC25C20617077571 /* Pods-ondeviceai.debug.xcconfig */,
-				AA3D32249605E3C8B0D5553D /* Pods-ondeviceai.release.xcconfig */,
-			);
-			name = Pods;
-			path = Pods;
 			sourceTree = "<group>";
 		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
@@ -99,8 +97,8 @@
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
-				7FCE5EC98611C13FB9D9D831 /* Pods */,
-				7B8F5F31982F2D75611794B7 /* ExpoModulesProviders */,
+				BF84077B5961F3A139CDDE2A /* Pods */,
+				7119F1DD3D54B53E38AC9D23 /* ExpoModulesProviders */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -124,12 +122,14 @@
 			path = ondeviceai/Supporting;
 			sourceTree = "<group>";
 		};
-		FA541F9047DB3B9FDDB7FBE3 /* ondeviceai */ = {
+		BF84077B5961F3A139CDDE2A /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				5F05BD7683959636B1923B63 /* ExpoModulesProvider.swift */,
+				3810AA3B3D8EA5DDBB88D7D8 /* Pods-ondeviceai.debug.xcconfig */,
+				4F1FE41A8CA13AFD83C9DC87 /* Pods-ondeviceai.release.xcconfig */,
 			);
-			name = ondeviceai;
+			name = Pods;
+			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -140,13 +140,13 @@
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ondeviceai" */;
 			buildPhases = (
 				08A4A3CD28434E44B6B9DE2E /* [CP] Check Pods Manifest.lock */,
-				D1698E4C27048906360F05D9 /* [Expo] Configure project */,
+				0E671352D61A680B214E9C00 /* [Expo] Configure project */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
 				800E24972A6A228C8D4807E9 /* [CP] Copy Pods Resources */,
-				7E095A26E6496AB6F137A158 /* [CP] Embed Pods Frameworks */,
+				A5A2C1115ED65669760502CE /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -196,7 +196,7 @@
 				BB2F792D24A3F905000567C9 /* Expo.plist in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				3E461D99554A48A4959DE609 /* SplashScreen.storyboard in Resources */,
-				19E7EA2FC4A4FA3D07E06E1B /* PrivacyInfo.xcprivacy in Resources */,
+				2B45B9A9279CBEC8637B3E57 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -242,27 +242,29 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		7E095A26E6496AB6F137A158 /* [CP] Embed Pods Frameworks */ = {
+		0E671352D61A680B214E9C00 /* [Expo] Configure project */ = {
 			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
 			files = (
 			);
-			inputPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ondeviceai/Pods-ondeviceai-frameworks.sh",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/React-Core-prebuilt/React.framework/React",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/ReactNativeDependencies/ReactNativeDependencies.framework/ReactNativeDependencies",
-				"${PODS_XCFRAMEWORKS_BUILD_DIR}/hermes-engine/Pre-built/hermes.framework/hermes",
+			inputFileListPaths = (
 			);
-			name = "[CP] Embed Pods Frameworks";
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env",
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/ondeviceai/ondeviceai.entitlements",
+				"$(SRCROOT)/Pods/Target Support Files/Pods-ondeviceai/expo-configure-project.sh",
+			);
+			name = "[Expo] Configure project";
+			outputFileListPaths = (
+			);
 			outputPaths = (
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/React.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ReactNativeDependencies.framework",
-				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/hermes.framework",
+				"$(SRCROOT)/Pods/Target Support Files/Pods-ondeviceai/ExpoModulesProvider.swift",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ondeviceai/Pods-ondeviceai-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
+			shellScript = "# This script configures Expo modules and generates the modules provider file.\nbash -l -c \"./Pods/Target\\ Support\\ Files/Pods-ondeviceai/expo-configure-project.sh\"\n";
 		};
 		800E24972A6A228C8D4807E9 /* [CP] Copy Pods Resources */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -290,28 +292,37 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ondeviceai/Pods-ondeviceai-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		D1698E4C27048906360F05D9 /* [Expo] Configure project */ = {
+		A5A2C1115ED65669760502CE /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
 			files = (
 			);
-			inputFileListPaths = (
-			);
 			inputPaths = (
-				"$(SRCROOT)/.xcode.env",
-				"$(SRCROOT)/.xcode.env.local",
-				"$(SRCROOT)/Pods/Target Support Files/Pods-ondeviceai/expo-configure-project.sh",
+				"${PODS_ROOT}/Target Support Files/Pods-ondeviceai/Pods-ondeviceai-frameworks.sh",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/RNAudioAPI/libavcodec.framework/libavcodec",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/RNAudioAPI/libavformat.framework/libavformat",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/RNAudioAPI/libavutil.framework/libavutil",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/RNAudioAPI/libswresample.framework/libswresample",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/React-Core-prebuilt/React.framework/React",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/ReactNativeDependencies/ReactNativeDependencies.framework/ReactNativeDependencies",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/hermes-engine/Pre-built/hermes.framework/hermes",
+				"${PODS_XCFRAMEWORKS_BUILD_DIR}/react-native-executorch/ExecutorchLib.framework/ExecutorchLib",
 			);
-			name = "[Expo] Configure project";
-			outputFileListPaths = (
-			);
+			name = "[CP] Embed Pods Frameworks";
 			outputPaths = (
-				"$(SRCROOT)/Pods/Target Support Files/Pods-ondeviceai/ExpoModulesProvider.swift",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/libavcodec.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/libavformat.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/libavutil.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/libswresample.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/React.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ReactNativeDependencies.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/hermes.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/ExecutorchLib.framework",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "# This script configures Expo modules and generates the modules provider file.\nbash -l -c \"./Pods/Target\\ Support\\ Files/Pods-ondeviceai/expo-configure-project.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ondeviceai/Pods-ondeviceai-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
 
@@ -321,7 +332,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				F11748422D0307B40044C1D9 /* AppDelegate.swift in Sources */,
-				24DE5B8D1879A6F359EAD4F7 /* ExpoModulesProvider.swift in Sources */,
+				0154BD736F240DFC80F4C9B1 /* ExpoModulesProvider.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -330,11 +341,13 @@
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = E553E9FAAC25C20617077571 /* Pods-ondeviceai.debug.xcconfig */;
+			baseConfigurationReference = 3810AA3B3D8EA5DDBB88D7D8 /* Pods-ondeviceai.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = ondeviceai/ondeviceai.entitlements;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8KHF8KJUPU;
 				ENABLE_BITCODE = NO;
 				GCC_PREPROCESSOR_DEFINITIONS = (
 					"$(inherited)",
@@ -353,22 +366,25 @@
 					"-lc++",
 				);
 				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_DEBUG";
-				PRODUCT_BUNDLE_IDENTIFIER = org.name.ondeviceai;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rodrigogsantana.ondeviceai;
 				PRODUCT_NAME = ondeviceai;
 				SWIFT_OBJC_BRIDGING_HEADER = "ondeviceai/ondeviceai-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 				VERSIONING_SYSTEM = "apple-generic";
 			};
 			name = Debug;
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = AA3D32249605E3C8B0D5553D /* Pods-ondeviceai.release.xcconfig */;
+			baseConfigurationReference = 4F1FE41A8CA13AFD83C9DC87 /* Pods-ondeviceai.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = ondeviceai/ondeviceai.entitlements;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8KHF8KJUPU;
 				INFOPLIST_FILE = ondeviceai/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -382,10 +398,11 @@
 					"-lc++",
 				);
 				OTHER_SWIFT_FLAGS = "$(inherited) -D EXPO_CONFIGURATION_RELEASE";
-				PRODUCT_BUNDLE_IDENTIFIER = org.name.ondeviceai;
+				PRODUCT_BUNDLE_IDENTIFIER = com.rodrigogsantana.ondeviceai;
 				PRODUCT_NAME = ondeviceai;
 				SWIFT_OBJC_BRIDGING_HEADER = "ondeviceai/ondeviceai-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
 				VERSIONING_SYSTEM = "apple-generic";
 			};
 			name = Release;
